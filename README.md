@@ -26,7 +26,7 @@ DesktopInfo: shows Windows and network information on your desktop
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, installation and settings.
+See the [User's Guide](Users%20Guide.md) for downloads, installation and settings.
 
 
 
@@ -47,6 +47,7 @@ See the [User's Guide](UsersGuide.md) for downloads, installation and settings.
 
 ## Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-04-25: Add: Settings: install for current user or all users (registry key)
 * 2026-04-24: Add: Context menu on Left/Right/Middle click (open about, settings, exit)
 * 2026-04-24: Add: Settings: when position is selected from settings form, main form also changes the position
