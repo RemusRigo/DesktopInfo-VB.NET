@@ -18,6 +18,7 @@ Public Class frmOptions
 
    Public Sub New(frmMain As frmDesktopInfo)
       InitializeComponent()
+      Icon = LoadIcon("Desktop.ico")
       _frmMain = frmMain
    End Sub
 

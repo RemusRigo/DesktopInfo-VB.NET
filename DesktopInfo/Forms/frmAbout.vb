@@ -6,6 +6,9 @@
 Public Class frmAbout
    Private Sub frmAbout_Load(sender As Object, e As EventArgs) Handles MyBase.Load
       lnkLblGitHub.Links.Add(0, lnkLblGitHub.Text.Length, "https://github.com/RemusRigo/")
+
+      imgPayPal.Image = LoadImage("PayPal.png")
+      imgRevolut.Image = LoadImage("Revolut.png")
    End Sub
 
    Private Sub lnkLblGitHub_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles lnkLblGitHub.LinkClicked

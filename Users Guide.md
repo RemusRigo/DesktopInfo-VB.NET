@@ -6,13 +6,23 @@
 
 Download the latest release from the [Releases page](https://github.com/RemusRigo/DesktopInfo-VB.NET/releases).
 
-|Build|Architecture|Required Runtime|
-|-|-|-|
-|`win-x64`|64-bit|none (self-contained single file)|
-|`win-x86`|32-bit|none (self-contained single file)|
+Each release contains one folder per framework and architecture:
 
-> On 64-bit Windows 10/11, use **x64**. The release is a single `DesktopInfo.exe` that already contains .NET 10,
-> so there is nothing else to install.
+|Folder|Target Framework|Architecture|Required Runtime|
+|-|-|-|-|
+|`net4.8 x64`|.NET Framework 4.8|64-bit|[.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) (included in Windows 10/11)|
+|`net4.8 x86`|.NET Framework 4.8|32-bit|[.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) (included in Windows 10/11)|
+|`net8.0 x64`|.NET 8.0|64-bit|[.NET 8.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)|
+|`net8.0 x86`|.NET 8.0|32-bit|[.NET 8.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/8.0)|
+|`net10.0 x64`|.NET 10.0|64-bit|[.NET 10.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)|
+|`net10.0 x86`|.NET 10.0|32-bit|[.NET 10.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/10.0)|
+
+> **Which one do I need?** On 64-bit Windows 10/11, use **x64**. The **net4.8** build runs without
+> installing anything. For the .NET 8.0/10.0 builds, pick the version whose **Desktop Runtime** you
+> already have installed, or install one from the links above.
+> The plain ".NET Runtime" is not enough; those builds need the **Desktop** Runtime.
+
+To check which runtimes are installed, run `dotnet --list-runtimes` and look for a `Microsoft.WindowsDesktop.App 8.x` or `10.x` line.
 
 
 

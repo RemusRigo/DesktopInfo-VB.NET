@@ -22,7 +22,6 @@ Partial Class frmOptions
    'Do not modify it using the code editor.
    <System.Diagnostics.DebuggerStepThrough()> _
    Private Sub InitializeComponent()
-      Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frmOptions))
       grpBoxPosition = New GroupBox()
       rBtnBottomRight = New RadioButton()
       rBtnBottomLeft = New RadioButton()
@@ -143,7 +142,6 @@ Partial Class frmOptions
       Controls.Add(btnOk)
       Controls.Add(grpBoxPosition)
       FormBorderStyle = FormBorderStyle.FixedSingle
-      Icon = CType(resources.GetObject("$this.Icon"), Icon)
       Name = "frmOptions"
       ShowInTaskbar = False
       StartPosition = FormStartPosition.CenterScreen

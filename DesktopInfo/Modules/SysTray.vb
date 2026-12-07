@@ -30,7 +30,7 @@ Module SysTray
       tray = New NotifyIcon()
       tray.Text = "DesktopInfo v1.1"
       'tray.Icon = SystemIcons.Application
-      tray.Icon = My.Resources.Resources.Desktop
+      tray.Icon = LoadIcon("Desktop.ico")
       tray.ContextMenuStrip = trayContextMenu
       tray.Visible = True
       tray.ShowBalloonTip(500, "DesktopInfo", "Running in background.", ToolTipIcon.Info)
